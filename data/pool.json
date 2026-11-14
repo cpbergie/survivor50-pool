@@ -1,7 +1,7 @@
 {
   "season": 51,
   "premiere": "2026-09-23",
-  "lastUpdated": "Episode 7 · Brady out",
+  "lastUpdated": "Episode 8 · Kilby, Kristin out",
   "mergeEp": 7,
   "tribes": { "Toka": "#f2c230", "Savu": "#9d7bff" },
   "placements": {},
@@ -14,11 +14,11 @@
     { "name": "Brady", "tribe": "Toka", "eliminatedEp": 7 },
     { "name": "Carter", "tribe": "Savu", "eliminatedEp": null },
     { "name": "Cristian", "tribe": "Savu", "eliminatedEp": null },
-    { "name": "Kilby", "aliases": ["Danny", "Danny Kilby"], "tribe": "Toka", "eliminatedEp": null },
+    { "name": "Kilby", "aliases": ["Danny", "Danny Kilby"], "tribe": "Toka", "eliminatedEp": 8 },
     { "name": "Devin", "tribe": "Toka", "eliminatedEp": null },
     { "name": "Eric", "tribe": "Savu", "eliminatedEp": null },
     { "name": "Jenna", "tribe": "Toka", "eliminatedEp": 4 },
-    { "name": "Kristin", "tribe": "Savu", "eliminatedEp": null },
+    { "name": "Kristin", "tribe": "Savu", "eliminatedEp": 8 },
     { "name": "Lewis", "tribe": "Toka", "eliminatedEp": null },
     { "name": "Linnea", "tribe": "Savu", "eliminatedEp": 5 },
     { "name": "Maggie", "tribe": "Toka", "eliminatedEp": null },
@@ -288,6 +288,38 @@
         "Maggie": 8,
         "Mike": 23,
         "Sharonda": 8
+      }
+    },
+    {
+      "episode": 8,
+      "source": { "globaltv": "survivor-51-episode-8-points.jpg" },
+      "base": {
+        "Thien An": 8,
+        "Jelly": 28,
+        "Carter": 8,
+        "Cristian": 43,
+        "Kilby": 0,
+        "Devin": 3,
+        "Eric": 13,
+        "Kristin": 20,
+        "Lewis": 23,
+        "Maggie": 3,
+        "Mike": 3,
+        "Sharonda": 23
+      },
+      "castawayPoints": {
+        "Thien An": 8,
+        "Jelly": 28,
+        "Carter": 8,
+        "Cristian": 43,
+        "Kilby": 0,
+        "Devin": 3,
+        "Eric": 13,
+        "Kristin": 20,
+        "Lewis": 23,
+        "Maggie": 3,
+        "Mike": 3,
+        "Sharonda": 23
       }
     }
   ]
