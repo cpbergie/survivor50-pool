@@ -1,7 +1,7 @@
 {
   "season": 51,
   "premiere": "2026-09-23",
-  "lastUpdated": "Episode 8 · Kilby, Kristin out",
+  "lastUpdated": "Episode 9 · Lewis out",
   "mergeEp": 7,
   "tribes": { "Toka": "#f2c230", "Savu": "#9d7bff" },
   "placements": {},
@@ -19,7 +19,7 @@
     { "name": "Eric", "tribe": "Savu", "eliminatedEp": null },
     { "name": "Jenna", "tribe": "Toka", "eliminatedEp": 4 },
     { "name": "Kristin", "tribe": "Savu", "eliminatedEp": 8 },
-    { "name": "Lewis", "tribe": "Toka", "eliminatedEp": null },
+    { "name": "Lewis", "tribe": "Toka", "eliminatedEp": 9 },
     { "name": "Linnea", "tribe": "Savu", "eliminatedEp": 5 },
     { "name": "Maggie", "tribe": "Toka", "eliminatedEp": null },
     { "name": "Mike", "tribe": "Toka", "eliminatedEp": null },
@@ -320,6 +320,34 @@
         "Maggie": 3,
         "Mike": 3,
         "Sharonda": 23
+      }
+    },
+    {
+      "episode": 9,
+      "source": { "globaltv": "survivor-51-episode-9-points.jpg" },
+      "base": {
+        "Thien An": 8,
+        "Jelly": 3,
+        "Carter": 18,
+        "Cristian": 3,
+        "Devin": 23,
+        "Eric": 8,
+        "Lewis": 35,
+        "Maggie": 3,
+        "Mike": 8,
+        "Sharonda": 3
+      },
+      "castawayPoints": {
+        "Thien An": 8,
+        "Jelly": 3,
+        "Carter": 18,
+        "Cristian": 3,
+        "Devin": 23,
+        "Eric": 8,
+        "Lewis": 35,
+        "Maggie": 3,
+        "Mike": 8,
+        "Sharonda": 3
       }
     }
   ]
