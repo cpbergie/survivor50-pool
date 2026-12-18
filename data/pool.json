@@ -5,7 +5,7 @@
   "mergeEp": 7,
   "tribes": { "Toka": "#f2c230", "Savu": "#9d7bff" },
   "placements": {},
-  "finale": { "episode": 13, "winner": "Sharonda", "runnersUp": ["Devin", "Eric"], "note": "Placement bonuses (+30 winner / +20 second) are already inside the Episode 13 GlobalTV points, so `placements` is left empty to avoid counting them twice. GlobalTV credited BOTH Devin and Eric with Second Place +20 (no third place)." },
+  "finale": { "episode": 13, "winner": "Sharonda", "runnersUp": ["Devin", "Eric"], "note": "Placement bonuses (+30 winner / +20 second) are already inside the Episode 13 GlobalTV points, so `placements` is left empty to avoid counting them twice. Devin and Eric tied for second (confirmed by the pool admin), so GlobalTV credited BOTH with Second Place +20 and there is no third place." },
   "castaways": [
     { "name": "Aaliyah", "tribe": "Toka", "eliminatedEp": 1 },
     { "name": "Alexis", "tribe": "Savu", "eliminatedEp": 5 },
@@ -421,7 +421,7 @@
     },
     {
       "episode": 13,
-      "source": { "globaltv": "survivor-51-episode-13-points.jpg", "note": "Finale: GlobalTV already includes Came in First Place +30 (Sharonda) and Came in Second Place +20 (Devin AND Eric)" },
+      "source": { "globaltv": "survivor-51-episode-13-points.jpg", "note": "Finale: GlobalTV already includes Came in First Place +30 (Sharonda) and Came in Second Place +20 (Devin AND Eric, a confirmed tie)" },
       "base": {
         "Jelly": 15,
         "Devin": 43,
