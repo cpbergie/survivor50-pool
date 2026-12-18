@@ -1,16 +1,17 @@
 {
   "season": 51,
   "premiere": "2026-09-23",
-  "lastUpdated": "Episode 12 · Thien An out",
+  "lastUpdated": "Episode 13 · Jelly, Mike out",
   "mergeEp": 7,
   "tribes": { "Toka": "#f2c230", "Savu": "#9d7bff" },
   "placements": {},
+  "finale": { "episode": 13, "winner": "Sharonda", "runnersUp": ["Devin", "Eric"], "note": "Placement bonuses (+30 winner / +20 second) are already inside the Episode 13 GlobalTV points, so `placements` is left empty to avoid counting them twice. GlobalTV credited BOTH Devin and Eric with Second Place +20 (no third place)." },
   "castaways": [
     { "name": "Aaliyah", "tribe": "Toka", "eliminatedEp": 1 },
     { "name": "Alexis", "tribe": "Savu", "eliminatedEp": 5 },
     { "name": "Thien An", "aliases": ["An", "An Thien An"], "tribe": "Toka", "eliminatedEp": 12 },
     { "name": "Ana", "tribe": "Savu", "eliminatedEp": 2 },
-    { "name": "Jelly", "aliases": ["Angelica"], "tribe": "Toka", "eliminatedEp": null },
+    { "name": "Jelly", "aliases": ["Angelica"], "tribe": "Toka", "eliminatedEp": 13 },
     { "name": "Brady", "tribe": "Toka", "eliminatedEp": 7 },
     { "name": "Carter", "tribe": "Savu", "eliminatedEp": 10 },
     { "name": "Cristian", "tribe": "Savu", "eliminatedEp": 11 },
@@ -22,7 +23,7 @@
     { "name": "Lewis", "tribe": "Toka", "eliminatedEp": 9 },
     { "name": "Linnea", "tribe": "Savu", "eliminatedEp": 5 },
     { "name": "Maggie", "tribe": "Toka", "eliminatedEp": 10 },
-    { "name": "Mike", "tribe": "Toka", "eliminatedEp": null },
+    { "name": "Mike", "tribe": "Toka", "eliminatedEp": 13 },
     { "name": "Ori", "tribe": "Savu", "eliminatedEp": 6 },
     { "name": "Patt", "tribe": "Toka", "eliminatedEp": 3 },
     { "name": "Rob", "tribe": "Savu", "eliminatedEp": 3 },
@@ -416,6 +417,24 @@
         "Eric": 8,
         "Mike": 28,
         "Sharonda": 13
+      }
+    },
+    {
+      "episode": 13,
+      "source": { "globaltv": "survivor-51-episode-13-points.jpg", "note": "Finale: GlobalTV already includes Came in First Place +30 (Sharonda) and Came in Second Place +20 (Devin AND Eric)" },
+      "base": {
+        "Jelly": 15,
+        "Devin": 43,
+        "Eric": 48,
+        "Mike": 20,
+        "Sharonda": 63
+      },
+      "castawayPoints": {
+        "Jelly": 15,
+        "Devin": 43,
+        "Eric": 48,
+        "Mike": 20,
+        "Sharonda": 63
       }
     }
   ]
