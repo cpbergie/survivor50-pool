@@ -83,6 +83,8 @@
         <p class="last-updated" id="last-updated"></p>
       </div>
 
+      <div class="champion-banner" id="champion-banner" hidden></div>
+
       <div class="empty-note" id="standings-empty" hidden>
         <strong>Season 51 hasn't started yet.</strong>
         Castaways drop and the draft happens soon — once picks are locked and
@@ -158,7 +160,11 @@
     </button>
   </div>
 
+  <!-- Season-finale reveal (filled in by celebration.js from data.finale) -->
+  <div id="celebration" class="celebration" role="dialog" aria-modal="true" aria-labelledby="cel-title" hidden></div>
+
   <script src="standings.js"></script>
   <script src="app.js"></script>
+  <script src="celebration.js"></script>
 </body>
 </html>

@@ -74,6 +74,7 @@ fetch('data/pool.json')
     buildRosters(data);
     buildWeekly(data);
     initClaim();
+    if (window.initCelebration) initCelebration(data);   // finale reveal (celebration.js)
   })
   .catch(err => console.error('Failed to load pool data:', err));
 
